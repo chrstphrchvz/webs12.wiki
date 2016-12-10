@@ -2,7 +2,7 @@
 A plaintext file for containing source code for an assembly program. These files usually have the extension `.asm`.
 
 ### AsmIDE
-AsmIDE is an IDE for S12 microcontroller assembly programming. Its UI consists of four main parts:
+AsmIDE is an existing IDE for S12 microcontroller assembly programming. Its UI consists of four main parts:
 
 1. a plaintext editor with [[syntax coloring|glossary#syntax coloring]],  
 1. a viewer for the assembly [[listing file|glossary#list file]] (also with syntax coloring),
@@ -10,6 +10,12 @@ AsmIDE is an IDE for S12 microcontroller assembly programming. Its UI consists o
 1. a [[serial monitor|glossary#serial monitor]] for interacting with the microcontroller.
 
 AsmIDE can load programs directly onto the microcontroller. For assembling programs, it is bundled with the Motorola `as12` assembler. AsmIDE runs natively on Windows, but can also be run on Linux or macOS using Wine. AsmIDE is open source, and was written using Delphi. AsmIDE is no longer maintained; Eric Engler, the author of AsmIDE, passed away in 2008.
+
+### D-Bug12
+D-Bug12 is an on-chip debugger monitor used for uploading, controlling, and debugging programs on an S12 microcontroller using a command-line interface. The [[Dragon12|glossary#Dragon12]] boards can be purchased with the D-Bug12 monitor programmed into the microcontroller. A reference guide, `DB12RG4.pdf`, is available online.
+
+### Dragon12
+Dragon12 is a series of development/trainer boards by [EVBPlus.com](http://www.evbplus.com) that combine an S12 microcontroller with various hardware already connected. These are the boards that have been used in the undergraduate microprocessors course at St. Mary's University for several years. Current models are the Dragon12-Plus2 and Dragon12-Light, which provide an MC9S12 microcontroller with a hardware such as a breadboard, 16x2 LCD, LEDs, pushbuttons, sensors, etc., and use a USB-to-serial converter, since most modern computers do not have serial ports.
 
 ### Header file
 A header or include file usually contains definitions of constants, usually with the filename extension `.h`. For S12 assembly programming, the `Reg9s12.h` header file is often used to have symbols that correspond to the addresses for registers of the hardware subsystems, interrupt vectors, etc. Using a header file adds convenience for the programmer, so that the definitions do not have to be copied manually into each program they write. Header files can be included at the beginning of an assembly program:
@@ -23,7 +29,7 @@ A header or include file usually contains definitions of constants, usually with
 When the assembler is run, the contents of the included file are effectively inserted at the position of the `#include` statement, without changing the user's program. Since the definitions of symbols in a header file are needed before they are referenced by statements in a program, the `#include` statement must appear before those program statements, so it is often put at the top of the program.
 
 ### HSW12
-HSW12 is an IDE for S12 microcontroller assembly programming. Its UI consists of a viewer for the [[list file]], a serial monitor with support for macros, and debugging features that integrate with the [[D-Bug12]] debugger monitor, such as a program counter follower and dedicated GUIs for sending D-Bug12 commands and inspecting registers, memory variables, and breakpoints. Unlike AsmIDE, it does not include a plaintext editor for composing assembly programs; instead, it can integrate with the user's choice of command-line or GUI plaintext editor, such as `vim`, `nano`, or `gedit`. HSW12 comes with its own assembler, `hsw12asm`, which was written as a more robust alternative to Motorola's `as12`. HSW12 is written in Perl 5 and Perl/Tk, and can run on Linux, macOS, and Windows, once the appropriate environment is installed (e.g. Perl 5, Perl/Tk, XQuartz on macOS). It was created circa 2001 and has been maintained by Dirk Heisswolf, an engineer at NXP, though in recent years only light maintenance has been done. The author of this project (Christopher Chavez) has made minor contributions to HSW12. 
+HSW12 is an existing IDE for S12 microcontroller assembly programming. Its UI consists of a viewer for the [[list file|glossary#list file]], a serial monitor with support for macros, and debugging features that integrate with the [[D-Bug12|glossary#D-Bug12]] debugger monitor, such as a program counter follower and dedicated GUIs for sending D-Bug12 commands and inspecting registers, memory variables, and breakpoints. Unlike AsmIDE, it does not include a plaintext editor for composing assembly programs; instead, it can integrate with the user's choice of command-line or GUI plaintext editor, such as `vim`, `nano`, or `gedit`. HSW12 comes with its own assembler, `hsw12asm`, which was written as a more robust alternative to Motorola's `as12`. HSW12 is written in Perl 5 and Perl/Tk, and can run on Linux, macOS, and Windows, once the appropriate environment is installed (e.g. Perl 5, Perl/Tk, XQuartz on macOS). It was created circa 2001 and has been maintained by Dirk Heisswolf, an engineer at NXP, though in recent years only light maintenance has been done. The author of this project (Christopher Chavez) has made minor contributions to HSW12. 
 
 ### List file
 The list file, or assembly listing file, is a file that shows the bytecode at a specified address for each line of an assembly program.
