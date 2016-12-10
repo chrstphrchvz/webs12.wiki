@@ -5,7 +5,7 @@ A plaintext file for containing source code for an assembly program. These files
 AsmIDE is an IDE for S12 microcontroller assembly programming. Its UI consists of four main parts:
 
 1. a plaintext editor with [[syntax coloring|glossary#syntax coloring]],  
-1. a viewer for the assembly [[listing file|glossary#listing file]] (also with syntax coloring),
+1. a viewer for the assembly [[listing file|glossary#list file]] (also with syntax coloring),
 1. a viewer for the assembler's output/error messages, and  
 1. a [[serial monitor|glossary#serial monitor]] for interacting with the microcontroller.
 
