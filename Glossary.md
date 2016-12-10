@@ -55,6 +55,9 @@ An S-Record file is a file containing an assembled program as in the S-Record fo
 ### S12 microcontroller
 The S12 microcontroller series refers to the HCS12 and MC9S12 16-bit microcontrollers, which were originally manufactured by Motorola, then Freescale, and now NXP. These microcontrollers began as the 16-bit successor to the 8-bit Motorola 68HC11. The S12 series has since been succeeded by the S12X series.
 
+### Serial monitor
+The serial monitor or terminal emulator is used for command-line or text based interaction with the microcontroller over a serial port. Similar to how a command-line program on a computer can print messages to the user by writing to `stdout` and receive user input by reading from `stdin`, a user can interact with a program running on a microcontroller by sending and receiving text via serial port. Combined with a debugger monitor such as [[D-Bug12|glossary#D-Bug12]], a programmer can control and debug programs over the serial connection using the serial monitor.
+
 ### Syntax coloring
 Syntax coloring or highlighting is a feature in many IDEs that color parts of program source code differently based on their syntactic meaning: for an assembly program, this could be done by coloring or formatting opcodes, symbols, literals, and comments differently.
 <!-- example figure? -->
