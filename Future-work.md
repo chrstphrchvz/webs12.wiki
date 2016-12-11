@@ -11,6 +11,10 @@ Although the `compilerflasher` component, as its name describes, also has capabi
 
 Once the IDE is able to send S-Record files directly to the development board, it would be ideal to support uploading a user's existing S-Record files, rather than requiring the user to assemble the original source code file again. This can be accomplished by creating an "Open S-Record file" or "Upload S-Record from file" button that then invokes a function similar to `openAsmFile()` currently used by "Open asm file" button.
 
+## Download list file
+
+A button can be added to download the list file for the programmer's convenience. Functionality for downloading the assembly file and S-Record can be reused to accomplish this. 
+
 ## User interface
 # Basic layout
 The goal for this semester was to recreate the layout of [[AsmIDE|glossary#asmide]], using tabs to switch between the assembly editor and list file, and similarly for between serial monitor and the assembler messages; and using a split pane between. This was attempted using Split.js and Bootstrap tabs, but was not done successfully due to issues; more advanced knowledge of CSS and how Split.js, Bootstrap, and the Ace editor are interacting.
