@@ -11,6 +11,12 @@ AsmIDE is an existing IDE for S12 microcontroller assembly programming. Its UI c
 
 AsmIDE can load programs directly onto the microcontroller. For assembling programs, it is bundled with the Motorola `as12` assembler. AsmIDE runs natively on Windows, but can also be run on Linux or macOS using Wine. AsmIDE is open source, and was written using Delphi. AsmIDE is no longer maintained; Eric Engler, the author of AsmIDE, passed away in 2008.
 
+### codebender
+
+[codebender.cc](http://codebender.cc/) was a free-of-charge online IDE for the Arduino microcontroller boards, and functioned as an alternative to the official desktop IDE for Arduino. Unfortunately, codebender's free service faced economical issues, and its shutdown was announced October 2016.
+
+Much of the infrastructure of codebender was open source, and for this project, the `compilerflasher` serial monitor was considered for reuse in this project. However, other projects such as `blockly-@rduino` have had limited success reusing `compilerflasher`, and it is not apparent that `compilerflasher` is intended for reuse, as its Javascript code currently checks that it is run only from `codebender.cc` websites, and there is no explicit source code or licensing information available, as well as limited public documentation. Although codebender plans to continue as a paid service, correspondence with them indicated they do not currently have the resources to support reuse of the `compilerflasher` component. 
+
 ### D-Bug12
 D-Bug12 is an on-chip debugger monitor used for uploading, controlling, and debugging programs on an S12 microcontroller using a command-line interface. The [[Dragon12|glossary#Dragon12]] boards can be purchased with the D-Bug12 monitor programmed into the microcontroller. A reference guide, `DB12RG4.pdf`, is available online.
 
