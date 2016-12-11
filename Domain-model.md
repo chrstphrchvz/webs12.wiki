@@ -1,0 +1,1 @@
+Although software artifacts are normally omitted from a domain model, the ones shown here are relevant to the user, since this is a programming tool. Only artifacts relevant to the user are considered.  
