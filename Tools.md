@@ -1,4 +1,4 @@
-## Software platform
+## Software platform and construction
 
 The web page for the IDE that the user interacts with is written as a single HTML file with some functionality defined as inline Javascript. The web page consists of four main areas stacked vertically, with control buttons at the very top. The main areas of the UI are:
 
