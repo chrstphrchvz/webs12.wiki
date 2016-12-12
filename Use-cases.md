@@ -97,4 +97,4 @@ Frequency of occurrence: Variable. Lower bound: every minute as small changes ar
 Open issues:  
 
 * There is no syntax highlighting in the list file viewer, so the location of errors can be difficult to spot without using the viewer's find feature.  
-* If there is no connectivity to the server, then steps 1-2 fail without notifying the user; the list file viewer, assembler message viewer, and previous S-Record are retained by the IDE web page. (Opened as GitHub issue #7.)  
+* If there is no connectivity to the server, then steps 1-2 fail without notifying the user; the list file viewer, assembler message viewer, and previous S-Record are retained by the IDE web page. (Opened as GitHub [issue #7](../../issues/7).)  
