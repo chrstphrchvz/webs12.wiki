@@ -33,7 +33,7 @@ Most IDEs and source code editors provide syntax coloring/highlighting for popul
 
 ## Offline version
 
-Some users may prefer to use an editor and assembler that runs locally, due to limited Internet access, privacy/security reasons, or personal preference. and are unable to connect to the server to run the assembler as needed. Currently, server access is needed for loading the web page and for running the assembler on the server, and the user's programs are only transmitted when assembled. For allowing access to the editor while offline, using the HTML5 application cache is one possible approach that is compatible with multiple modern web browsers. Depending on the choice of assembler (`as12` or `hsw12asm`), and without rewriting the assembler in a readily usable language such as Javascript, certain compiled components are needed in order to have a turnkey environment.
+Some users may prefer to use an editor and assembler that runs locally, due to limited Internet access, privacy/security reasons, or personal preference. and are unable to connect to the server to run the assembler as needed. Currently, server access is needed for loading the web page and for running the assembler on the server, and the user's programs are only transmitted when assembled. For allowing access to the editor while offline, using service workers (replacement for HTML5 application cache) is one possible approach that is compatible with multiple modern web browsers. Depending on the choice of assembler (`as12` or `hsw12asm`), and without rewriting the assembler in a readily usable language such as Javascript, certain compiled components are needed in order to have a turnkey environment.
 
 ## Security improvements
 
