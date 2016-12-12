@@ -22,6 +22,10 @@ A button can be added to download the list file for the programmer's convenience
 
 The goal for this semester was to recreate the layout of [[AsmIDE|glossary#asmide]], using tabs to switch between the assembly editor and list file, and similarly for between serial monitor and the assembler messages; and using a split pane between. This was attempted using Split.js and Bootstrap tabs, but was not done successfully due to issues; more advanced knowledge of CSS and how Split.js, Bootstrap, and the Ace editor are interacting.
 
+### Open multiple files
+
+Currently, only a single assembly file can be open at a time. This was deemed sufficient since the programs written are normally contained in a single file. Still, the user may want to have another file open to study or copy from. This requires abstracting the document (editor contents) from the visible editor UI, and supporting multiple documents. Using a tabbed interface can help organize multiple documents open, as is done with many modern text editors.
+
 ### Debugger integration
 A more advanced feature would be to recreate the debugger interface in [[HSW12]], which works by detecting and parsing any D-Bug12 output from the microcontroller, and can generate commands for D-Bug12 for certain actions: reading/writing registers and locations in memory, adjusting breakpoints. One useful feature HSW12 provided is a program counter follower, which highlights a line of the list file based on D-Bug12 printing the register contents (e.g. when using the `RD` D-Bug12 command or after a `SWI` software breakpoint instruction).
 
