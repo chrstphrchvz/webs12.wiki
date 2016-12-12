@@ -1,5 +1,7 @@
 The current implementation focused on 2 use cases: edit an assembly file, and run the assembler. A third use case would be interact with the development board; currently, only a preliminary effort is included for this use case (the codebender serial monitor is  borrowed  using a single HTML iframe, and is not as within the scope of the IDE as, for example, debugger integration). A unimplemented fourth use case is the ability to upload an assembled program (S-Record) to the development board. These four use cases correspond to four commands that a programmer typically runs when developing for any similar microcontroller: run a text editor, invoke the compiler or assembler, download the program to the microcontroller, then interact with the microcontroller using a terminal emulator.
 
+[Download use case diagram as PDF](UseCaseDiagram.pdf)
+
 ## Use case: Edit assembly file  
 
 Scope: Web S12 IDE (web page)  
