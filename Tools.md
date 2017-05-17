@@ -19,7 +19,7 @@ The main requirement for hosting is a web server with Perl 5 and an HTTP server 
 
 ## Components reused
 
-The project reused several existing software components rather than recreating their functionality from scratch. Primary examples are the `hsw12asm` assembler, and the codebender serial monitor. The project is run popular web technology platforms. It is currently hosted using a web server running Apache and Perl 5.
+The project reused several existing software components rather than recreating their functionality from scratch. Primary examples are the `hsw12asm` assembler, Ace code editor, and the codebender serial monitor. The project is run on popular web technology platforms. It is currently hosted using a web server running Apache and Perl 5.
 
 ## Development tools
 
