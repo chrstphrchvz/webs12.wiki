@@ -39,7 +39,7 @@ Some users may prefer to use an editor and assembler that runs locally, due to l
 
 ### Security improvements
 
-The web page and the user's programs are sent over unencrypted HTTP, so it is possible for eavesdropper to recover user's programs being are sent to or from the assembler. Using HTTPS can improve the security for end users by not allowing their programs to be intercepted. According to Host-ed.net features for free web hosting, SSL is available.
+The web page and the user's programs are sent over unencrypted HTTP, so it is possible for eavesdropper to recover user's programs being are sent to or from the assembler. Using HTTPS can improve the security for end users by not allowing their programs to be intercepted. According to Host-ed.net features for free web hosting, SSL is available. **Update:** the server now has HTTPS; cf. [issue #8](https://github.com/chrstphrchvz/eg6328/issues/8).
 
 ### C program support
 
