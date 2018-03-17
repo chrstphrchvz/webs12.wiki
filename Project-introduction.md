@@ -20,7 +20,7 @@ the assemble on the server and allow the user to download the list file and bina
 that can then be uploaded to the microcontroller using a terminal program such as
 HyperTerminal or `minicom`. To implement this, an open source code editor that runs in a web
 browser such as Ace can be used—since these would require interacting with a
-JavaScript API, there will have to be server-side and client-side Javascript code to be written.
+JavaScript API, there will have to be ~~server-side and~~ client-side Javascript code to be written.
 The HSW12 assembler runs in Perl 5, and is an existing open source component that can be
 reused for this system. A server side process will be needed to load the editor on the user’s
 browser, and then receive the finished assembly code from the editor and pass it to the
