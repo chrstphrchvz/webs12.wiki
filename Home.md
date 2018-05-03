@@ -1,1 +1,1 @@
-Welcome to the eg6328 wiki!
+Welcome to the WebS12 wiki!
