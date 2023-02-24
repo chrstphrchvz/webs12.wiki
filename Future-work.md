@@ -1,15 +1,3 @@
-### Serial communication and monitor (codebender replacement)
-
-Prior to working on this project, the [[codebender|glossary#codebender]] serial monitor (aka `compilerflasher`) was a candidate for reuse, as it had already accomplished a few major tasks:
-
-1. communicate with the serial port from the web browser,
-1. create a serial monitor UI in the web browser.
-
-Although the `compilerflasher` component, as its name describes, also has capability for compiling and uploading Arduino programs, the funtionality that was to be reused was the serial communication and serial monitor UI. Modern web browsers do not currently provide a native way of allowing web pages to access serial ports. Some web browsers, such as Firefox, allow communicating with serial ports by using an NPAPI plugin and Chrome allows Chrome apps to communicate with serial ports. Previously, this was also done using Java applets. There has been some work on proposing a WebSerial API that would eliminate the need for separate browser apps or plugins. Until then, some alternatives to investigate include:
-
-* node-serialport. The main disadvantage is that it requires writing a Chrome app; Chrome apps are going to be discontinued in the near future for OSes other than Chrome OS.
-* p5.js-serial. This is probably the most viable alternative. While it currently does require runnign 
-
 ### Other modes for opening files
 
 Once the IDE is able to send S-Record files directly to the development board, it would be ideal to support uploading a user's existing S-Record files, rather than requiring the user to assemble the original source code file again. This can be accomplished by creating an "Open S-Record file" or "Upload S-Record from file" button that then invokes a function similar to `openAsmFile()` currently used by "Open asm file" button.
