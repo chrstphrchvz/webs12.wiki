@@ -37,10 +37,6 @@ Most IDEs and source code editors provide syntax coloring/highlighting for popul
 
 Some users may prefer to use an editor and assembler that runs locally, due to limited Internet access, privacy/security reasons, or personal preference. and are unable to connect to the server to run the assembler as needed. Currently, server access is needed for loading the web page and for running the assembler on the server, and the user's programs are only transmitted when assembled. For allowing access to the editor while offline, using service workers (replacement for HTML5 application cache) is one possible approach that is compatible with multiple modern web browsers. Depending on the choice of assembler (`as12` or `hsw12asm`), and without rewriting the assembler in a readily usable language such as Javascript, certain compiled components are needed in order to have a turnkey environment.
 
-### Security improvements
-
-The web page and the user's programs are sent over unencrypted HTTP, so it is possible for eavesdropper to recover user's programs being are sent to or from the assembler. Using HTTPS can improve the security for end users by not allowing their programs to be intercepted. According to Host-ed.net features for free web hosting, SSL is available. **Update:** the server now has HTTPS; cf. [issue #8](https://github.com/chrstphrchvz/eg6328/issues/8).
-
 ### C program support
 
 A GNU toolchain was available for the S12 platform; it may be possible to run this on a server and allow compiling C programs, which are another popular way of programming S12 and similar microcontrollers. The Ace editor includes modes for editing C source code. A different hosting provider may be required if arbitrary programs cannot be run or compiled on the current Host-ed.net server.
